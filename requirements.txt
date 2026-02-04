@@ -1,0 +1,19 @@
+# Scientific computing
+numpy
+scipy
+matplotlib
+
+# Testing
+pytest
+pytest-cov
+
+# Code quality
+ruff
+mypy
+
+# Utilities
+pyyaml
+tqdm
+
+# Local library (adjust path as needed)
+# -e ../../libraries/<library-name>

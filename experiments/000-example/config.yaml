@@ -1,0 +1,15 @@
+# Configuration for Experiment NNN
+
+experiment:
+  name: "Description"
+  description: "Brief description"
+
+parameters:
+  # Add your parameters here
+  param1: value1
+  param2: value2
+
+output:
+  save_trajectory: false
+  figure_format: "png"
+  figure_dpi: 300
